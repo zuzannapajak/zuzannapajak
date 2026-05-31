@@ -77,7 +77,7 @@ The visual outputs below present selected experiment views and model-analysis re
 ---
 ### Crestron / AV Control Interfaces
 
-Winner of the international competition **The Crestron Construct UI Design**. More info: [Crestron Construct UI Design Winner announcement](https://www.crestron.com/News/Blog/August-2025/The-Crestron-Construct-UI-Design-Winner)
+Winner of the international competition **The Crestron Construct UI Design**. More info: [Crestron Construct UI Design Winner](https://www.crestron.com/News/Blog/August-2025/The-Crestron-Construct-UI-Design-Winner)
 
 HTML5 and Crestron CH5 interfaces for audiovisual room control systems.
 
@@ -93,6 +93,23 @@ The screenshots below show selected control interface views designed for AV room
 </p>
 
 Related project document: [Project Acceptance Document](https://github.com/user-attachments/files/28437455/gliwice.pdf)
+
+---
+### Explainable Medical Decision Support
+
+A human-centered AI decision-support prototype focused on medical risk prediction, explainable outputs and alternative scenarios.
+
+**Technologies:** Python, Jupyter Notebook, machine learning, data analysis
+**Focus:** decision-support systems, explainable AI, healthcare-oriented ML and user-centered design
+
+The screenshot below presents the decision-support concept, combining medical risk prediction with a more interpretable and user-centered way of communicating AI-assisted recommendations.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/32fb954f-aebb-4719-ae93-f22a958984b8" width="48%" alt="Explainable medical decision-support screen 1" />
+  <img src="https://github.com/user-attachments/assets/414702cd-30e5-42ea-86e1-56a5064ebe0d" width="48%" alt="Explainable medical decision-support screen 2"/>  
+</p>
+
+[EMDS ML prediction result](https://github.com/user-attachments/files/28438501/EMDS.pdf)
 
 ---
 ### Virtual Assistant in Speech Therapy
@@ -116,20 +133,6 @@ The project explored how digital tools can support speech therapy by helping pat
   <a href="https://www.youtube.com/watch?v=R9uY-oj_zwA">
     Watch the Logomentor demo on YouTube
   </a>
-</p>
-
----
-### Explainable Medical Decision Support
-
-A human-centered AI decision-support prototype focused on medical risk prediction, explainable outputs and alternative scenarios.
-
-**Technologies:** Python, Jupyter Notebook, machine learning, data analysis
-**Focus:** decision-support systems, explainable AI, healthcare-oriented ML and user-centered design
-
-The screenshot below presents the decision-support concept, combining medical risk prediction with a more interpretable and user-centered way of communicating AI-assisted recommendations.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/32fb954f-aebb-4719-ae93-f22a958984b8" width="85%" alt="Explainable medical decision-support prototype" />
 </p>
 
 ---
