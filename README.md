@@ -1,21 +1,42 @@
 # Hi, I'm Zuzanna Pająk 👋
 
-I am a Software Engineering and Machine Learning student interested in building reliable, user-oriented and data-driven software systems. My work combines full-stack development, machine learning, cloud-based technologies and AI-oriented applications.
+I work at the intersection of software engineering and machine learning, building reliable, user-oriented and data-driven systems. My projects combine full-stack development, workflow automation, cloud technologies and applied AI.
 
-I focus on projects that connect software engineering with real-world impact: educational platforms, medical and health-related machine learning, LLM evaluation tools, decision-support systems and intelligent automation.
-
+I focus on projects that connect software engineering with real-world impact, including developer tools, educational platforms, healthcare-oriented machine learning, LLM evaluation workflows, decision-support systems and intelligent automation.
 
 ## What I work on
-
 * Full-stack web applications with React, Next.js, TypeScript, Prisma and Supabase
+* Developer tools and workflow automation using n8n, JavaScript and external APIs
 * Machine learning pipelines for classification, risk prediction and data analysis
 * LLM evaluation and optimization workflows
 * Backend services, APIs, workers and data processing tools
-* Applied AI projects focused on usability, reliability and measurable outcomes
+* Applied AI systems focused on usability, reliability, explainability and measurable outcomes
 * User interfaces for AV and control systems
 
-
 ## Featured projects
+
+### Community PR Guardian
+
+An explainable, rule-based workflow for automating the initial triage of public GitHub pull requests while keeping final decisions under human control.
+
+**Technologies:** n8n Cloud, JavaScript, GitHub REST API, HTTP APIs, HTML, Git and GitHub
+**Focus:** developer tooling, workflow automation, pull request analysis, security-aware checks, explainable scoring and human-in-the-loop review
+
+The workflow retrieves pull request metadata and changed files through the GitHub API, then performs deterministic checks covering contribution quality, test and documentation changes, pull request scope and selected security indicators.
+
+Each finding includes supporting evidence and a defined score deduction. Based on blockers and the final score, the contribution is routed to one of three outcomes:
+
+✅ Ready for Review
+🟡 Manual Review Recommended
+❌ Changes Required
+
+The system is designed to support reviewers rather than replace them. It does not automatically approve, reject, merge or modify pull requests.
+
+<p align="center"> <img src="https://raw.githubusercontent.com/zuzannapajak/community-pr-guardian-demo/main/screenshots/workflow-overview.png" width="100%" alt="Community PR Guardian n8n workflow overview" /> </p>
+
+<p align="center"> <img src="https://raw.githubusercontent.com/zuzannapajak/community-pr-guardian-demo/main/screenshots/ready-for-review.png" width="32%" alt="Community PR Guardian Ready for Review result" /> <img src="https://raw.githubusercontent.com/zuzannapajak/community-pr-guardian-demo/main/screenshots/manual-review.png" width="32%" alt="Community PR Guardian Manual Review Recommended result" /> <img src="https://raw.githubusercontent.com/zuzannapajak/community-pr-guardian-demo/main/screenshots/changes-required.png" width="32%" alt="Community PR Guardian Changes Required result" /> </p>
+
+See more: [Community PR Guardian repository](https://github.com/zuzannapajak/community-pr-guardian-demo)
 
 ### IntegratESG
 
@@ -73,6 +94,8 @@ The visual outputs below present selected experiment views and model-analysis re
   <img src="https://github.com/user-attachments/assets/6a3a3e2c-cfb9-4e34-8e54-b255c2fe9a4c" width="32%" alt="Cardiovascular risk prediction experiment screenshot" />
   <img src="https://github.com/user-attachments/assets/386eda83-a9ec-4ea2-9306-c91b01744c69" width="64%" alt="Cardiovascular risk prediction visualization" />
 </p>
+
+See more: [Cardiovascular Disease Risk Prediction using Machine Learning](https://github.com/zuzannapajak/cardio-risk-prediction)
 
 ---
 ### Crestron / AV Control Interfaces
@@ -168,14 +191,16 @@ A Java desktop application for practicing navigation exercises using a nautical 
 
 * **Languages:** Python, TypeScript, JavaScript, Java, C++, C#
 * **Frontend:** React, Next.js, HTML, CSS
-* **Backend & Data:** Node.js, Prisma, Supabase, REST APIs, SQL
+* **Backend & Data:** Node.js, Prisma, Supabase, SQL, REST APIs
+* **Automation & Developer Tools:** n8n, GitHub REST API, workflow orchestration, Git and GitHub
 * **Machine Learning:** scikit-learn, XGBoost, pandas, NumPy, dimensionality reduction, model evaluation
-* **Tools:** Git, GitHub, VS Code, Docker, Linux basics
+* **Tools & Infrastructure:** VS Code, Docker, Linux basics
 * **Other:** Crestron, Q-SYS, AV control systems
 
 ## Currently interested in
 
 * Software engineering roles involving full-stack or backend development
+* Developer tooling, workflow automation and engineering productivity
 * Machine learning and data science projects
 * LLM evaluation, AI tooling and intelligent automation
 * Cloud-based and distributed systems
